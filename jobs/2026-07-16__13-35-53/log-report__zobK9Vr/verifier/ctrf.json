@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784189184.891394,
+            "stop": 1784189184.9099395
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.00033575600002677675,
+                "start": 1784189184.8982599,
+                "stop": 1784189184.899649,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_is_valid_json",
+                "status": "passed",
+                "duration": 0.00033953099998029757,
+                "start": 1784189184.899809,
+                "stop": 1784189184.90089,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_schema",
+                "status": "passed",
+                "duration": 0.00024862099996880715,
+                "start": 1784189184.9010322,
+                "stop": 1784189184.9021392,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_contents",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0003629240000293521,
+                "start": 1784189184.902264,
+                "stop": 1784189184.909181,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_contents():\n        \"\"\"Verify the summary matches the access log: request count, client count, and top path.\"\"\"\n        with REPORT.open() as f:\n            report = json.load(f)\n    \n>       assert report[\"total_requests\"] == 6\nE       assert 5 == 6\n\n/tests/test_outputs.py:38: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
